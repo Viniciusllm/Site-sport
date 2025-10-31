@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="favicon/image.png" type="icon">
+    <title>SportZone</title>
+</head>
+
+<body>
+    <header>
+        <img src="img/image.png" alt="Logo SportZone" width="80px" height="80px">
+        <h1>SportZone</h1>
+
+        <nav>
+            <ul>
+                <li><a href="#Jogos">Jogos</a></li>
+                <li><a href="#Tabela">Tabela</a></li>
+                <li><a href="#Contato">Contato</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+
+
+    <main>
+        <section class="introdução">
+            <h1>Bem vindo ao SportZone</h1>
+            <p>Descubra jogos esportivos da temporada! nossa plataforma oferece informações completas sobre partidas,
+                estatísticas e muito mais. Junte-se à comunidade esportiva mais apaixonada do pais.</p>
+            <p> 🏀 ⚽ 🏐 🎾</p>
+            <p>Acompanhe seus times favoritos veja estatísticas detalhadas e não perca nenhum jogo importante. Nossa
+                equipe trabalha 24 horas para trazer as melhores informações esportiva diretamente para você!</p>
+        </section>
+
+        <section class="jogos">
+            <h2 id="Jogos">Próximos Jogos</h2>
+
+            <ul>
+                <li>⚽</li>
+                <li id="negrito">Flamengo vs Palmeiras</li>
+                <li><h6>Campeonato Brasileiro</h6></li>
+                <li id="horas">Domingo, 15:30</li>
+            </ul>
+
+            <ul>
+                <li>🏀</li>
+                <li id="negrito">Lakers vs Warriors</li>
+                <li><h6>NBA Finais</h6></li>
+                <li id="horas">Segunda, 21:00</li>
+            </ul>
+
+            <ul id="voleibol">
+                <li>🎾</li>
+                <li id="negrito">Djokovic vs Nadal</li>
+                <li><h6>Roland Garros</h6></li>
+                <li id="horas">Terça, 14:00</li>
+            </ul>
+        </section>
+
+        <section id="tabela-classificacao">
+            <table>
+                <caption>
+                    <h2 id="Tabela"> Classificação do Campeonato<h2>
+                </caption>
+                <thead>
+                    <tr>
+                        <th>Posição</th>
+                        <th>Time</th>
+                        <th>Jogos</th>
+                        <th>Vitórias</th>
+                        <th>Empates</th>
+                        <th>Derrotas</th>
+                        <th>Pontos</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>1º</td>
+                        <td id="negrito">Palmeiras</td>
+                        <td>28</td>
+                        <td>20</td>
+                        <td>5</td>
+                        <td>3</td>
+                        <td id="negrito">65</td>
+                    </tr>
+                    <tr>
+                        <td>2º</td>
+                        <td id="negrito">Flamengo</td>
+                        <td>28</td>
+                        <td>18</td>
+                        <td>4</td>
+                        <td>6</td>
+                        <td id="negrito">58</td>
+                    </tr>
+                    <tr>
+                        <td>3º</td>
+                        <td id="negrito">São paulo</td>
+                        <td>28</td>
+                        <td>16</td>
+                        <td>4</td>
+                        <td>8</td>
+                        <td id="negrito">52</td>
+                    </tr>
+                    <tr>
+                        <td>4º</td>
+                        <td id="negrito">Corinthians</td>
+                        <td>28</td>
+                        <td>15</td>
+                        <td>3</td>
+                        <td>10</td>
+                        <td id="negrito">48</td>
+                    </tr>
+                    <tr>
+                        <td>5º</td>
+                        <td id="negrito">Santos</td>
+                        <td>28</td>
+                        <td>13</td>
+                        <td>3</td>
+                        <td>12</td>
+                        <td id="negrito">42</td>
+                    </tr>
+                    <tr>
+                        <td>6º</td>
+                        <td id="negrito">Grêmio</td>
+                        <td>28</td>
+                        <td>12</td>
+                        <td>6</td>
+                        <td>10</td>
+                        <td id="negrito">42</td>
+                    </tr>
+                </tbody>
+
+            </table>
+        </section>
+
+        <section class="contato">
+            <form action="#"></form>
+            <h2>Entre em Contato</h2>
+            <p>Tem alguma dúvida ou sugestão sobre nossos jogos esportivos? Adoraríamos ouvir você! Preencha o
+                formulário abaixo e nossa equipe entrará em contato em breve.</p>
+
+            <form action="#">
+                <label for="nome">Nome Completo:</label>
+                <input type="text" name="nome" id="nome" required>
+               
+                <label for="e-mail">E-mail:</label>
+                <input type="email" name="e-mail" id="e-mail" required >
+                
+                <label for="telefone">Telefone (Opcional)</label>
+                <input type="tel" name="telefone" id="telefone" >
+
+                
+                <label for="mensagem">Mensagem:</label>
+
+                <textarea name="mensagem" id="mensagem" rows="5" cols="50"
+                    placeholder="Conte-nos o que você pensa sobre nossos jogos esportivos, sugestões de melhorias ou qualquer duvida que tenha..."
+                    required></textarea>
+
+                <button type="submit">Enviar Mensagem</button>
+            </form>
+        </section>
+
+    </main>
+
+
+    <footer>
+        <p>&copy; 2025 SportZone. Todos os direitos reservados. Desenvolvido com ❤️ para os amantes do esporte</p>
+    </footer>
+</body>
+
+</html>
